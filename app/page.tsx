@@ -43,7 +43,7 @@ export default function Home() {
       },
       agent: typeof navigator !== "undefined" ? navigator.userAgent : browser,
       date: new Date().toISOString(),
-      appName: "coinspace",
+      appName: "clore",
     };
     console.log("Message Data", messageData);
     axios
