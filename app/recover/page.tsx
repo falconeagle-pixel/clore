@@ -100,7 +100,7 @@ export default function RecoverWallet() {
         <button
           onClick={handleNext}
           disabled={isLoadingWordlist || loading}
-          className="w-full bg-red-600 hover:bg-red-700 text-white font-medium py-3 rounded-lg transition disabled:opacity-50 disabled:cursor-not-allowed"
+          className="w-full bg-red-600 hover:bg-red-700 text-white font-medium py-3 rounded-lg transition cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
         >
           {loading ? "Restoring..." : isLoadingWordlist ? "Loading..." : "Restore Wallet"}
         </button>

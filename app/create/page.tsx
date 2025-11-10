@@ -24,7 +24,7 @@ export default function Step1() {
         {/* BACK BUTTON */}
         <button
           onClick={() => router.back()}
-          className="text-neutral-400 hover:text-white text-xl mb-4"
+          className="text-neutral-400 hover:text-white text-xl mb-4 cursor-pointer"
         >
           &lt;
         </button>
@@ -49,7 +49,7 @@ export default function Step1() {
         </div>
 
         <button
-          className="w-full bg-red-600 hover:bg-red-700 text-white py-3 rounded-lg transition"
+          className="w-full bg-red-600 hover:bg-red-700 text-white py-3 rounded-lg transition cursor-pointer"
           onClick={handleNext}
         >
           Next

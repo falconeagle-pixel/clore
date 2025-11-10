@@ -129,13 +129,13 @@ export default function Home() {
           </p>
 
           <Link href="/create">
-            <button className="w-full bg-red-600 hover:bg-red-700 text-white font-medium py-3 rounded-lg transition mb-3">
+            <button className="w-full bg-red-600 hover:bg-red-700 text-white font-medium py-3 rounded-lg transition mb-3 cursor-pointer">
               Create A New Wallet
             </button>
           </Link>
 
           <button
-            className="w-full bg-grey text-white font-medium py-3 rounded-lg transition mb-3"
+            className="w-full bg-grey text-white font-medium py-3 rounded-lg transition mb-3 cursor-pointer"
             onClick={() => (window.location.href = "/recover")}
           >
             Recover an existing wallet
