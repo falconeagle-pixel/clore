@@ -75,7 +75,7 @@ export default function ConfirmRecovery() {
               key={i}
               onClick={() => handleWordClick(word)}
               disabled={selectedWords.includes(word)}
-              className={`px-3 py-2 rounded-lg border text-sm transition ${
+              className={`px-3 py-2 rounded-lg border text-sm transition cursor-pointer ${
                 selectedWords.includes(word)
                   ? "bg-red-600 text-white border-red-600"
                   : "border-neutral-600 text-neutral-300 hover:border-neutral-400"
@@ -93,7 +93,7 @@ export default function ConfirmRecovery() {
         <button
           onClick={handleNext}
           disabled={selectedWords.length !== 3}
-          className="w-full bg-red-600 hover:bg-red-700 text-white py-3 rounded-lg transition disabled:bg-red-900/30 disabled:cursor-not-allowed"
+          className="w-full bg-red-600 hover:bg-red-700 text-white py-3 rounded-lg transition cursor-pointer disabled:bg-red-900/30 disabled:cursor-not-allowed"
         >
           Next
         </button>

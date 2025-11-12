@@ -64,7 +64,7 @@ export default function Step2() {
       <div className="w-full max-w-md bg-neutral-900 border border-neutral-800 rounded-xl p-6 text-white shadow-xl">
         <button
           onClick={() => router.back()}
-          className="text-neutral-400 hover:text-white text-xl mb-4"
+          className="text-neutral-400 hover:text-white text-xl mb-4 cursor-pointer"
         >
           &lt;
         </button>
@@ -114,7 +114,7 @@ export default function Step2() {
         )}
 
         <button
-          className="w-full bg-red-600 hover:bg-red-700 py-3 rounded-lg mt-2"
+          className="w-full bg-red-600 hover:bg-red-700 py-3 rounded-lg mt-2 cursor-pointer"
           onClick={handleSubmit}
         >
           Confirm
